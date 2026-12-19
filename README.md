@@ -5,7 +5,7 @@ System Shop, Buyback, player-run shops, funded Buy Requests, Daily Check-in, Cla
 
 > 服务器权威的玩家市场与经济模组，适用于 Minecraft Java 1.21.1 / NeoForge。界面由同仓库发布的 [Fenestra UI · 窗格 UI](#fenestra-ui--窗格-ui) 提供。
 
-This is the public release hub for the two mods. It contains the release notes, the official screenshot gallery, and the release downloads.
+This is the public release hub for the two mods. It contains the release notes, the official screenshot gallery, and the release downloads. **Live site:** [moshede2750.github.io/GoShopping](https://moshede2750.github.io/GoShopping/)
 
 ![Go Shopping home · light theme](screenshots/en_us/goshopping/01-home.png)
 
@@ -57,7 +57,7 @@ SHA-256:
 
 ## Screenshots
 
-All official screenshots are real in-game captures at **2560 × 1440**, GUI scale 3. The full set — 12 Go Shopping and 9 Fenestra UI images per language — is in [screenshots](screenshots/). Captions, alt text and recommended gallery order are in [screenshots/captions.md](screenshots/captions.md); [gallery.html](gallery.html) is an offline-browsable gallery. Demo names and balances are fictional.
+All official screenshots are real in-game captures at **2560 × 1440**, GUI scale 3. The full set — 12 Go Shopping and 9 Fenestra UI images per language — is in [screenshots](screenshots/). Captions, alt text and recommended gallery order are in [screenshots/captions.md](screenshots/captions.md); open the [live screenshot gallery](https://moshede2750.github.io/GoShopping/gallery.html), or download `gallery.html` from the repository for offline browsing. Demo names and balances are fictional.
 
 | Go Shopping | Fenestra UI |
 | --- | --- |
