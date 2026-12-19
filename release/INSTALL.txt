@@ -1,0 +1,6 @@
+Go Shopping 1.0.0 + Fenestra UI 1.3.1
+Minecraft Java 1.21.1 | NeoForge 21.1.268 | Java 21
+
+Stop the server and back up the complete world and addon data. Replace old development copies, including any earlier 1.0.0 jar. Extract both jars from mods into the mods directory on every client and server. Start the game, join once and press K. A permission level 2 operator can open Admin Center. Use /goshopping admin reconcile after upgrading. Use matching v2 builds on both ends. Restore all matching data together for rollback.
+
+停服并备份整个世界、玩家资料和扩展数据。替换旧测试包，包括同名的 1.0.0。将 mods 里的两个 JAR 都放入客户端和服务端的 mods 目录。双方使用相同版本。进服后按 K 打开商城，权限等级 2 的管理员可以进入管理中心。升级后用 /goshopping admin reconcile 核对资金，回滚时同时恢复配套存档。
