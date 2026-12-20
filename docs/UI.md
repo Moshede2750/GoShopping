@@ -1,0 +1,30 @@
+# Marketplace Storefront · 去购物
+
+Press K with no screen open in a world, or issue `/goshopping menu`. Rebind in Controls. A missing channel produces a compatibility message. Closing the non-pausing screen leaves the economy running. The header shows the player's available funds and unread count. Use Send to search online recipients. Offline payments remain available by command.
+
+## Using the window
+
+The approved B concept applies throughout. Light opens by default. Change the screen palette to Dark, Glass or High Contrast from the persistent toolbar on every screen. The choice lasts for the client process. It leaves the library's global settings intact. Fenestra owns surfaces, type, motion, item rendering, tooltips, blur and its fallback. The menu uses a single row of labelled tabs, independent filter rails, a featured shop, five recent listings and three-column product grids. My Shops keeps the shop header, visibility tabs and seller actions together. The [operator workspace](ADMIN_CENTER.md) has grouped navigation and a Home button.
+
+Use Tab and Shift+Tab to traverse, arrows within groups, Enter or Space to activate, and Escape to dismiss a picker, editor or detail before closing. An edited form requires a second cancellation to discard. The body of each sheet scrolls above its actions. Search waits 320 ms after an edit or accepts Enter. Page changes keep filters. Shop drill-down keeps the return page and scroll offset. Fenestra fits a minimum 780 × 400 logical workspace at high GUI scales. Rails scroll independently. Previous, page count and Next occupy fixed slots in a footer outside the scrolling pane. A single page has no pager. Each catalog card reserves two lines for the description and shows an em dash when empty. Hover or focus a clipped description for help. Click it or press Enter to open a scrollable copy if it exceeds the eight-line tooltip. Actions occupy equal slots at the bottom of each row, including disabled actions. Switching views replaces a disposable content fragment inside the retained window. Hover or focus a truncated label or item for details.
+
+| Destination | Actions and rules |
+| --- | --- |
+| Home | Check your balance, daily eligibility and unread count. Open a featured shop or another section. |
+| System Shop | Filter by category and sort by order, name or price. Buy units, observing stack size, stock and period quota. |
+| Buyback | Check your exact matching inventory count, select a number of units and review the payout. Zero-owned offers remain visible. |
+| Player Market | Sort by newest or either price direction. Filter by registry item type. Visit a seller, search inside their shop, report a shop or listing, or buy part of a lot. Self purchases are unavailable. |
+| My Shops | Create or edit a name, description and icon. Pause or reopen the shop. Deposit items from the server inventory picker. The editor totals identical component specifications across slots and the server checks them again at commit. Change price or set the new total escrow quantity. Increasing takes the difference. Decreasing returns it. Unlist hides a lot while preserving escrow. Relist needs no second deposit. Removal returns items or records a pending return. Delete only after all returns finish. Sales show both charges, proceeds and buyer name. |
+| Buy Requests | Choose a registry item or an exact inventory stack. Confirm the reserved payment. Filter to your requests to refund the remainder. Other players supply a partial or complete fill against matching inventory. |
+| Daily Check-in | The calendar covers 24 previous months through next month. Actual week rows share the available height with the reward and eligibility column. Use the arrows to navigate dates. Overflow scrolls with the content. After claiming, the reward preview describes the next check-in. Reset time uses the displayed server zone. Check marks, today, streak, next reward, server zone, reset time and remaining age and play seconds come from the server. A trusted account bypasses the two minima. Denial consumes no claim. |
+| Claim Inbox | Claim one stack or all complete stacks that fit. Offline and overflow deliveries persist. Free space and retry if needed. |
+| History and notices | Review nonzero signed changes, resulting balance and available counterparty information. Open notices from the header, then acknowledge one or all. The badge refreshes with queries and successful actions. |
+| Send | Choose the online recipient, check the name and hover for UUID details, enter an integral amount and confirm. |
+
+Reports use the server's categories and an optional comment. The server normalizes text and can reject controls, blocked terms, excessive length, duplicate cases or rapid submissions. The owner cannot see the reporter. Correct invalid fields in the sheet. Moderation locks cannot be bypassed with seller controls.
+
+## Consistency
+
+Every screen opens from a server snapshot. Dates display in the local zone except for calendar days and the check-in reset on the Daily page, which use the server zone. Currency names and configured symbols come from the server. The storefront omits the generic ¤ placeholder when displaying the named currency. Integer grouping follows the client locale. The preview uses the same checked Fees.quote function as execution. For each fill, multiply the integer unit price by quantity and floor each basis-point charge independently. A market buyer pays gross plus buyer fee. Sellers receive gross less tax. A request reserves gross and charges only the supplier tax on each fill. System offers use zero rates. A listing fee is paid once on creation.
+
+Loading placeholders, empty guidance, pending locks and retryable errors keep the current operation explicit. A save displays the returned balance and change. If rules or stock change while a form is open, review the warning. A conflict requires reloading before committing against a new revision. No operation automatically resubmits after timeout. Check history and refresh before a new attempt. See [protocol](NETWORK.md).

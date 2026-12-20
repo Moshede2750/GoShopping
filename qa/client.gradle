@@ -1,0 +1,21 @@
+import java.time.Duration
+
+allprojects {
+    afterEvaluate {
+        sourceSets.main.java.srcDir('qa/client')
+        def locale = project.hasProperty('zh') ? 'zh_cn' : 'en_us'
+        def sandbox = file("build/stage07-"+locale)
+        neoForge.runs.client {
+            gameDirectory = sandbox
+            systemProperty 'goshopping.reopen', project.hasProperty('reopen').toString()
+            programArguments.addAll '--width','1600','--height','920'
+        }
+        tasks.named('runClient') {
+            timeout=Duration.ofMinutes(10)
+            doFirst {
+                sandbox.mkdirs()
+                new File(sandbox,'options.txt').text="version:3955\nlang:"+locale+"\ntutorialStep:none\nonboardAccessibility:false\n"
+            }
+        }
+    }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "goshopping:food",
+    "en": "Food",
+    "zh": "食物",
+    "icon": {
+      "encoded": "minecraft:apple",
+      "max": 64
+    },
+    "order": 0,
+    "enabled": true
+  },
+  {
+    "id": "goshopping:farm",
+    "en": "Farming",
+    "zh": "农作物",
+    "icon": {
+      "encoded": "minecraft:wheat",
+      "max": 64
+    },
+    "order": 1,
+    "enabled": true
+  },
+  {
+    "id": "goshopping:blocks",
+    "en": "Blocks",
+    "zh": "方块",
+    "icon": {
+      "encoded": "minecraft:grass_block",
+      "max": 64
+    },
+    "order": 2,
+    "enabled": true
+  },
+  {
+    "id": "goshopping:gear",
+    "en": "Equipment",
+    "zh": "装备",
+    "icon": {
+      "encoded": "minecraft:diamond_chestplate",
+      "max": 1
+    },
+    "order": 3,
+    "enabled": true
+  },
+  {
+    "id": "goshopping:daily",
+    "en": "Daily rewards",
+    "zh": "每日签到",
+    "icon": {
+      "encoded": "minecraft:clock",
+      "max": 64
+    },
+    "order": 4,
+    "enabled": true
+  },
+  {
+    "id": "goshopping:other",
+    "en": "Other",
+    "zh": "其他",
+    "icon": {
+      "encoded": "minecraft:barrel",
+      "max": 64
+    },
+    "order": 5,
+    "enabled": true
+  }
+]

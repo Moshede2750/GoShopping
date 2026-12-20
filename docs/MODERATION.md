@@ -1,0 +1,21 @@
+# Player content and moderation
+
+Shop names, descriptions, item search labels and report comments pass the server policy. Names are required. Controls, section-sign formatting and malformed Unicode fail. Raw input is bounded before NFKC normalization, format-character removal, space normalization and trimming. The server checks final UTF-16 length. The optional filter compares literal substrings after root-locale case conversion, removing spaces, formatting, controls and nonspacing marks. For example, a blocked term also matches fullwidth text and text split with zero-width spaces. No user regular expressions run. Matching decomposes accents and maps the Cyrillic lookalikes а е о р с х і у to a e o p c x i y. This can also match legitimate accented words and cannot identify every lookalike. Test terms with your community's languages. Changes apply to future submissions and edits and leave stored records intact. Use plain text for all future display fields. Never interpret a player's text as command-bearing components.
+
+## Reporting
+
+An online player may submit a configured category and optional comment against a currently visible shop or listing. The server snapshots shop name and description or listing label, price and quantity within 512 units. It rejects unknown and hidden targets, duplicate open reports by the same reporter on that target, submissions inside the per-player cooldown and open-count violations. Last submission time survives review and restart. Only closed records can be evicted for space. If all slots are unresolved, new reports return LIMIT.
+
+Operators with vanilla level 2 can page by status and search by target, snapshot, category, report ID, owner or reporter UUID or name. Use the current report revision to transition OPEN to DISMISSED, RESOLVED or ACTION_TAKEN with a reason. Review records actor and time. Moderation and review are separate audited operations. Take action before marking ACTION_TAKEN.
+
+Only privileged query results contain reporter identity and comment. Submissions have no account posting and never appear in the reporter's public transaction history. Public report events carry operation, report UUID, target UUID and sequence. Moderation notifications contain target data and action codes only. Restrict console, logs, world files and backups to trusted staff. Operators should keep private case details out of public descriptions.
+
+## Locks and recovery
+
+Use [operator commands](COMMANDS.md) to inspect hidden records by ID, report ID, shop, owner, item, lock or lifecycle status. Refresh the target revision before acting. All actions require a plain reason of up to 96 characters.
+
+- HIDE locks a listing while preserving the seller's listed flag and all escrow. CLEAR removes the lock. A previously paused listing stays paused. Visibility still depends on shop and expiry.
+- CLOSE closes and locks a shop. UNLOCK clears the lock while keeping its current open flag. REOPEN explicitly clears the lock and opens it. Shop locks also block new listings and owner edits. Owners can withdraw only while both the shop and the lot are unlocked. Expiry and operator returns still run. They cannot change a lock, reactivate a locked lot or reopen a locked shop.
+- REMOVE withdraws the remaining quantity through the common safe return path. Full storage or unavailable items leave PENDING with the quantity intact. A pending notice includes the cause. Use pending inspection, free inventory or claim capacity, restore required registries and retry. The seller receives a resolution notice on success. No command discards outstanding escrow.
+
+Overview reads require level 2. The service caches aggregates per ledger sequence for at most the current UTC second. It reads balances, current reserves, escrow, cumulative counters, reports and inboxes directly, without replaying ledger history. Listed and unlisted counts reflect active flags, including lots temporarily hidden by shop state until swept. Moderated counts include locked shops and locked lots with escrow. Expired request counts include retained expired records and overdue active requests. Page reserves by namespace and status for active and retained closed holds. A nonzero discrepancy requires investigation and a consistent backup. No diagnostic repairs balances.

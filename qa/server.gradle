@@ -1,0 +1,8 @@
+// Opt-in JVM evidence for the physical dedicated GameTest server.
+allprojects {
+    afterEvaluate {
+        neoForge.runs.gameTestServer {
+            jvmArgument '-Xlog:class+load=info:file=stage07-classes.log'
+        }
+    }
+}

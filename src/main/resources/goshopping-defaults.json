@@ -1,0 +1,9 @@
+{
+  "version": 1, "revision": 0,
+  "entries": [
+    {"id":"goshopping:bread","kind":"SYSTEM","name":"","description":"","category":"food","order":0,"enabled":true,"price":5,"limit":32,"period":"DAY","stacks":[{"spec":{"encoded":"minecraft:bread","max":64},"count":2}]},
+    {"id":"goshopping:wheat","kind":"BUYBACK","name":"","description":"","category":"farm","order":0,"enabled":true,"price":2,"limit":64,"period":"DAY","stacks":[{"spec":{"encoded":"minecraft:wheat","max":64},"count":3}]},
+    {"id":"goshopping:first","kind":"REWARD","name":"","description":"","category":"daily","order":0,"enabled":true,"price":10,"limit":0,"period":"DAY","stacks":[]},
+    {"id":"goshopping:second","kind":"REWARD","name":"","description":"","category":"daily","order":1,"enabled":true,"price":15,"limit":0,"period":"DAY","stacks":[{"spec":{"encoded":"minecraft:apple","max":64},"count":1}]}
+  ]
+}
